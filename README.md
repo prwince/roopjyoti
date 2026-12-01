@@ -59,7 +59,9 @@ The public storefront reads products, product images, contact settings, and heal
 
 The API and storefront must share an origin so browsers send the admin cookie. Restart the API after changing environment settings. Previously issued sessions are invalidated when upgrading to server-side sessions; sign in again.
 
-The sample names, descriptions, prices, soy-wax claims, burn times, tax wording, and brand story are illustrative. Verify and replace them with your business's actual information before publishing. The supplied images include Kimirica branding: use them publicly only with permission, or replace them with your own product photography. Images are bundled locally; Google Fonts still requires network access.
+The sample names, descriptions, prices, soy-wax claims, burn times, tax wording, and brand story are illustrative. Verify and replace them with your business's actual information before publishing. The bundled candle photos are stock placeholders, not photos of your products; replace them with your own product photography before selling. Images are bundled locally; Google Fonts still requires network access.
+
+The placeholder photos are from Pexels, whose [license](https://www.pexels.com/license/) permits free use on websites. Sources: [c1](https://www.pexels.com/photo/a-candle-on-a-container-near-the-wooden-lid-11137705/), [c2](https://www.pexels.com/photo/candle-in-a-black-container-8282319/), [c3](https://www.pexels.com/photo/glass-candle-jars-on-white-surface-6311850/), [c4](https://www.pexels.com/photo/a-burning-candle-with-blank-label-6311848/), [c5](https://www.pexels.com/photo/burning-candle-on-glass-container-7004674/), [c6](https://www.pexels.com/photo/lighted-candles-in-glass-containers-7004675/), [c7](https://www.pexels.com/photo/jars-with-scented-candles-6311863/), and [c8](https://www.pexels.com/photo/candles-in-jars-6755612/).
 
 ## Checks
 
