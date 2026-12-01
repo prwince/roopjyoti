@@ -1,0 +1,12 @@
+{
+  "name": "roopjyoti",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix apps/web run dev",
+    "dev:api": "cd services/api && .venv/bin/python -m uvicorn main:app --reload --env-file .env --host 127.0.0.1 --port 8000",
+    "build": "npm --prefix apps/web run build",
+    "lint": "npm --prefix apps/web run lint",
+    "test:api": "cd services/api && .venv/bin/python -m unittest -v test_api",
+    "format": "npm --prefix apps/web run format"
+  }
+}
